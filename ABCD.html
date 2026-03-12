@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projet JavaScript</title>
+
+    <style>
+        /* CSS */
+        
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            text-align: center;
+            padding: 40px;
+        }
+        
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 400px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1 {
+            color: #333;
+        }
+        
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background: #4facfe;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background: #0077ff;
+        }
+        
+        #resultat {
+            margin-top: 20px;
+            font-size: 20px;
+            color: #222;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Exercices JavaScript</h1>
+
+        <button onclick="doubleNombre()">Double d'un nombre</button>
+
+        <button onclick="premierElement()">Premier élément du tableau</button>
+
+        <button onclick="heuresSecondes()">Heures → secondes</button>
+
+        <button onclick="nombrePair()">Nombre pair ?</button>
+
+        <div id="resultat">Résultat ici</div>
+
+    </div>
+
+    <script>
+        // Doubler un nombre
+        function double(n) {
+            return n * 2;
+        }
+
+        function doubleNombre() {
+            document.getElementById("resultat").innerHTML =
+                "Double de 6 = " + double(6);
+        }
+
+        // Premier élément tableau
+        function getFirstValue(arr) {
+            return arr[0];
+        }
+
+        function premierElement() {
+            document.getElementById("resultat").innerHTML =
+                "Premier élément = " + getFirstValue([10, 20, 30]);
+        }
+
+        // Heures en secondes
+        function howManySeconds(h) {
+            return h * 3600;
+        }
+
+        function heuresSecondes() {
+            document.getElementById("resultat").innerHTML =
+                "2 heures = " + howManySeconds(2) + " secondes";
+        }
+
+        // Vérifier pair
+        function isEven(n) {
+            return n % 2 === 0;
+        }
+
+        function nombrePair() {
+            document.getElementById("resultat").innerHTML =
+                "7 est pair ? " + isEven(7);
+        }
+    </script>
+
+</body>
+
+</html>
